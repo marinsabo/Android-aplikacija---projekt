@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema prozora prije nego što Compose nacrta sučelje (sprječava bijeli bljesak). -->
+    <style name="Theme.Cimeri" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cimeri_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
